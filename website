@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paqueta League</title>
+  <style>
+    body {font-family:Arial, sans-serif; margin:40px; background:#f8f9fa;}
+    h1 {color:#1f6feb;}
+    .card {background:#fff; padding:16px; border-radius:10px; box-shadow:0 1px 4px rgba(0,0,0,0.1); margin-bottom:20px;}
+  </style>
+</head>
+<body>
+  <h1>⚽ Paqueta League</h1>
+
+  <div class="card">
+    <h2>Next Match</h2>
+    <p><strong>Paqueta FC</strong> vs <strong>North Stars</strong><br>Sat 25 Oct, 19:00 · Wembley</p>
+  </div>
+
+  <div class="card">
+    <h2>Standings</h2>
+    <ol>
+      <li>Paqueta FC — 13 pts</li>
+      <li>North Stars — 11 pts</li>
+      <li>East Rovers — 8 pts</li>
+    </ol>
+  </div>
+
+  <p>Made by Paqueta’s Party 💪</p>
+</body>
+</html>
